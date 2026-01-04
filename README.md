@@ -5,7 +5,7 @@ Vmiss提供中国香港、日本、韩国和美国等四大机房云服务器产
 # VMISS最新优惠码
 为减轻用户购买负担，2024新春期间，Vmiss商家推出最新促销代码，购买所有Vmiss日本机房、韩国BGP线路、美国BGP线路云服务器均可享受八折优惠，而且续费优惠。
 
-<strong>优惠码：最新优惠码访问http://www.idccoupon.com/12701.html</strong>
+<strong>优惠码：最新优惠码访问https://www.idccoupon.com/12701.html</strong>
 
 <strong>优惠幅度：</strong>永久八折优惠
 
@@ -694,10 +694,6 @@ Vmiss提供四大机房多款云服务器方案，而有些方案租用性价比
 </tbody>
 </table>
 <span style="color: #ff9900;">注意：</span>购买以上热门方案时，如果处于售罄状态，可以隔几天再看看库存情况。
-<h2><span style="color: #33cccc;">如何使用Vmiss促销代码？</span></h2>
-Vmiss促销代码使用相对比较隐蔽，在购买时需要格外注意，其优惠码输入框如下图所示：
-
-<img class="alignnone wp-image-12704" src="http://www.idccoupon.com/wp-content/uploads/2022/10/vmissco.jpg" alt="Vmiss促销代码输入框" width="836" height="355" />
 <h2><span style="color: #33cccc;">测试IP地址</span></h2>
 美国机房测试IP：<span style="color: #ff0000;">209.146.112.147</span>
 
