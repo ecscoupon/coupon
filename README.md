@@ -3,7 +3,7 @@
 Vmiss提供中国香港、日本、韩国和美国等四大机房云服务器产品方案，整体租用费用比较廉价，更重要的是，Vmiss商家经常还会推出促销代码及优惠套餐方案，可以说进一步为广大用户减少了租用成本。
 <img width="1288" height="736" alt="2026-01-04 22 20 59" src="https://github.com/user-attachments/assets/c718ee6e-813b-49b1-ab83-d24ba3cddcc1" />
 # VMISS最新优惠码
-为减轻用户购买负担，2024新春期间，Vmiss商家推出最新促销代码，购买所有Vmiss日本机房、韩国BGP线路、美国BGP线路云服务器均可享受八折优惠，而且续费优惠。
+为减轻用户购买负担，2026年期间，Vmiss商家推出最新促销代码，购买所有Vmiss日本机房、韩国BGP线路、美国BGP线路云服务器均可享受八折优惠，而且续费优惠。
 
 <strong>优惠码：最新优惠码访问https://www.idccoupon.com/12701.html</strong>
 
