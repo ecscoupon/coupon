@@ -1,7 +1,9 @@
-# Vmiss优惠码及特价香港VPS方案整理（2026年版）
+# Vmiss优惠码 - 2026年全场9折，香港国际8折，全场特价VPS整理及选型配置
 # Vmiss介绍
+
 Vmiss提供中国香港、日本、韩国和美国等四大机房云服务器产品方案，整体租用费用比较廉价，更重要的是，Vmiss商家经常还会推出促销代码及优惠套餐方案，可以说进一步为广大用户减少了租用成本。
-<img width="1288" height="736" alt="2026-01-04 22 20 59" src="https://github.com/user-attachments/assets/c718ee6e-813b-49b1-ab83-d24ba3cddcc1" />
+<img width="688" height="536" alt="Vmiss优惠码" src="https://github.com/ecscoupon/pictures/blob/main/vmiss.png" />
+
 # VMISS最新优惠码
 为减轻用户购买负担，2026年期间，Vmiss商家推出最新促销代码，购买所有Vmiss日本机房、韩国BGP线路、美国BGP线路云服务器均可享受八折优惠，而且续费优惠。
 
